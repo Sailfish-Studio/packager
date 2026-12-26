@@ -1,5 +1,5 @@
 {
-  "name": "@turbowarp/packager",
+  "name": "@failfish-studio/packager",
   "version": "3.14.0",
   "description": "Converts Scratch projects into HTML files, zip archives, or executable programs for Windows, macOS, and Linux.",
   "main": "dist/packager.js",
@@ -18,17 +18,17 @@
     "postpublish": "node src/build/nodejs/update-readme.js restore"
   },
   "author": "GarboMuffin",
-  "homepage": "https://github.com/TurboWarp/packager#readme",
+  "homepage": "https://failfish-studio.github.io/packager",
   "keywords": [
     "scratch",
     "packager"
   ],
   "bugs": {
-    "url": "https://github.com/TurboWarp/packager/issues"
+    "url": "https://github.com/failfish-Studio/packager/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/TurboWarp/packager.git"
+    "url": "https://github.com/failfish-Studio/packager.git"
   },
   "license": "MPL-2.0",
   "dependencies": {
@@ -52,9 +52,9 @@
     "fastestsmallesttextencoderdecoder": "^1.0.22",
     "html-webpack-plugin": "^5.6.8",
     "rimraf": "^2.7.1",
-    "scratch-audio": "github:TurboWarp/scratch-audio#develop",
-    "scratch-render": "github:TurboWarp/scratch-render#develop",
-    "scratch-vm": "github:TurboWarp/scratch-vm#develop",
+    "scratch-audio": "github:failfish Studio/scratch-audio#develop",
+    "scratch-render": "github:failfish Studio/scratch-render#develop",
+    "scratch-vm": "github:failfish Studio/scratch-vm#develop",
     "style-loader": "^4.0.0",
     "svelte": "^3.44.3",
     "svelte-loader": "^3.2.4",

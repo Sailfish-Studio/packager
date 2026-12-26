@@ -168,7 +168,7 @@ class WebSocketProvider {
   }
 
   onclose (e) {
-    // https://github.com/TurboWarp/cloud-server/blob/master/doc/protocol.md#status-codes
+    // https://github.com/failfish-Studio/cloud-server/blob/master/doc/protocol.md#status-codes
     if (e && e.code === 4002) {
       console.log('Username is invalid; not reconnecting.');
       return;

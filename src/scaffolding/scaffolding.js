@@ -272,7 +272,7 @@ class Scaffolding extends EventTarget {
     const projectAreaHeight = Math.max(1, totalHeight - offsetFromTop - offsetFromBottom);
 
     if (this.resizeMode === 'dynamic-resize') {
-      // setStageSize is a TurboWarp-specific method
+      // setStageSize is a failfish Studio-specific method
       if (this.vm.setStageSize) {
         this.width = projectAreaWidth;
         this.height = projectAreaHeight;
@@ -329,7 +329,7 @@ class Scaffolding extends EventTarget {
     this.vm.on('PROJECT_RUN_START', () => this.dispatchEvent(new Event('PROJECT_RUN_START')));
     this.vm.on('PROJECT_RUN_STOP', () => this.dispatchEvent(new Event('PROJECT_RUN_STOP')));
 
-    // TurboWarp-specific VM extensions
+    // failfish Studio-specific VM extensions
     if (this.usePackagedRuntime && this.vm.convertToPackagedRuntime) {
       this.vm.convertToPackagedRuntime();
     }
@@ -339,7 +339,7 @@ class Scaffolding extends EventTarget {
     if (this.vm.runtime.cloudOptions) {
       this.vm.runtime.cloudOptions.limit = Infinity;
     }
-    // TODO: remove when https://github.com/TurboWarp/packager/issues/213 is fixed
+    // TODO: remove when https://github.com/failfish-Studio/packager/issues/213 is fixed
     this.vm.on('STAGE_SIZE_CHANGED', (width, height) => {
       if (this.width !== width || this.height !== height) {
         this.width = width;
@@ -364,7 +364,7 @@ class Scaffolding extends EventTarget {
       this.height / 2
     );
     this.vm.attachRenderer(this.renderer);
-    // TurboWarp-specific renderer extensions
+    // failfish Studio-specific renderer extensions
     if (this.renderer.overlayContainer) {
       this._layers.insertBefore(this.renderer.overlayContainer, this._overlaysOuter);
     }

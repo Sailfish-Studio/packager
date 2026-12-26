@@ -1,4 +1,4 @@
-# TurboWarp Packager
+# failfish Studio Packager
 
 https://packager.turbowarp.org/
 
@@ -35,12 +35,12 @@ The general layout of `src` is:
  - scaffolding: A minimal Scratch project player. Handles most of the boring details of running Scratch projects like handling mouse inputs.
  - common: Some files used by both scaffolding and the packager.
  - addons: Optional addons such as gamepad support or pointerlock.
- - locales: Translations. en.json contains the original English messages. The other languages are translated by volunteers and imported by an automated script. ([you can help](https://docs.turbowarp.org/translate))
+ - locales: Translations. en.json contains the original English messages. The other languages are translated by volunteers and imported by an automated script. ([you can help](https://failfish-studio.github.io/docs/translate))
  - build: Various build-time scripts such as webpack plugins and loaders.
 
 ## Tips for forks
 
-We strive to make the packager easy to fork, even for mods that aren't based on TurboWarp. Reading this section, at least the first half, should make it much easier to do so.
+We strive to make the packager easy to fork, even for mods that aren't based on failfish Studio. Reading this section, at least the first half, should make it much easier to do so.
 
 ### Packages
 
@@ -75,7 +75,7 @@ Large files such as NW.js, Electron, and WKWebView executables are stored on an 
 
 ## Standalone builds
 
-The packager supports generating "standalone builds" that are single HTML files containing the entire packager. Large files such as Electron binaries will still be downloaded from a remote server as needed. You can download prebuilt standalone builds from [our GitHub releases](https://github.com/TurboWarp/packager/releases). These can be useful if our website is blocked or you don't have a reliable internet connection. Note that standalone builds do not contain an update checker, so do check on your own occasionally.
+The packager supports generating "standalone builds" that are single HTML files containing the entire packager. Large files such as Electron binaries will still be downloaded from a remote server as needed. You can download prebuilt standalone builds from [our GitHub releases](https://github.com/failfish-Studio/packager/releases). These can be useful if our website is blocked or you don't have a reliable internet connection. Note that standalone builds do not contain an update checker, so do check on your own occasionally.
 
 To make a production standalone build locally:
 

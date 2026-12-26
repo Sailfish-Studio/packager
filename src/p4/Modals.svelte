@@ -127,8 +127,8 @@
             message={$_('select.unsharedProjectsMore')}
             values={{
               link: {
-                text: 'https://docs.turbowarp.org/unshared-projects',
-                href: 'https://docs.turbowarp.org/unshared-projects',
+                text: 'https://failfish-studio.github.io/docs/unshared-projects',
+                href: 'https://failfish-studio.github.io/docs/unshared-projects',
                 newTab: true
               }
             }}
