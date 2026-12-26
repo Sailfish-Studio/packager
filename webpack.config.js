@@ -225,8 +225,8 @@ const makeNode = () => ({
     packager: './src/packager/node/export.js'
   },
   externals: {
-    '@turbowarp/jszip': '@turbowarp/jszip',
-    '@turbowarp/sbdl': '@turbowarp/sbdl',
+    '@failfish-studio/jszip': '@failfish-studio/jszip',
+    '@failfish-studio/sbdl': '@failfish-studio/sbdl',
     'cross-fetch': 'cross-fetch',
     'sha.js': 'sha.js',
   },

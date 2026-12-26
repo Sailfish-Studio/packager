@@ -2,7 +2,7 @@ import {test} from 'node:test';
 import assert from 'node:assert';
 import fs from 'fs';
 import path from 'path';
-import JSZip from '@turbowarp/jszip';
+import JSZip from '@failfish-studio/jszip';
 import {downloadProject} from '../../src/packager/download-project.js'
 
 const readTestProject = (name) => {

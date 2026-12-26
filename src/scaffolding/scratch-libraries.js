@@ -2,10 +2,10 @@
 
 import VM from 'scratch-vm';
 import Renderer from 'scratch-render';
-import ScratchStorage from '@turbowarp/scratch-storage';
+import ScratchStorage from '@failfish-studio/scratch-storage';
 import AudioEngine from 'scratch-audio';
-import {BitmapAdapter} from '@turbowarp/scratch-svg-renderer';
-import {loadFonts} from '@turbowarp/scratch-render-fonts';
+import {BitmapAdapter} from '@failfish-studio/scratch-svg-renderer';
+import {loadFonts} from '@failfish-studio/scratch-render-fonts';
 
 export {
     VM,

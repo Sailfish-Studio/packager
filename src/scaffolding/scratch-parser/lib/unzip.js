@@ -1,4 +1,4 @@
-var JSZip = require('@turbowarp/jszip');
+var JSZip = require('@failfish-studio/jszip');
 
 /**
  * Unpacks a zip file.

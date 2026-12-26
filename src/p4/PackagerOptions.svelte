@@ -1,7 +1,7 @@
 <script>
   import {onDestroy} from 'svelte';
   // Standard JSON can't represent values such as Infinity, which some options use.
-  import * as ExtendedJSON from '@turbowarp/json';
+  import * as ExtendedJSON from '@failfish-studio/json';
   import {_} from '../locales/index.js';
   import {slide, fade} from 'svelte/transition';
   import Section from './Section.svelte';
